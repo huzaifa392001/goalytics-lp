@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Goalytics — Goal Execution. Intelligence. Momentum.</title>
+    <meta
+      name="description"
+      content="Run collaborative planning sessions, align on OKRs, and get AI-powered insights. Goalytics helps organizations turn strategy into measurable progress."
+    />
+    <link rel="icon" href="assets/favicon.ico" sizes="any" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-canvas" aria-hidden="true">
+      <div class="bg-orb bg-orb--1"></div>
+      <div class="bg-orb bg-orb--2"></div>
+      <div class="bg-grid"></div>
+    </div>
+
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="logo" href="#top" aria-label="Goalytics home">
+          <img
+            class="logo__img"
+            src="assets/logo-white.svg"
+            width="200"
+            height="36"
+            alt=""
+            decoding="async"
+          />
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          data-nav-toggle
+        >
+          <span class="nav-toggle__bar" aria-hidden="true"></span>
+          <span class="visually-hidden">Menu</span>
+        </button>
+        <nav class="nav" id="site-nav" data-nav>
+          <a href="#about">About</a>
+          <a href="#features">Platform</a>
+          <a href="#offer">What We Offer</a>
+          <a href="#how">How It Works</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="btn btn--sm btn--primary header-cta" href="#contact">Get a demo</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- 1. Hero -->
+      <section class="section hero" id="top" aria-labelledby="hero-title">
+        <div class="container hero__grid">
+          <div class="hero__content">
+            <p class="eyebrow" data-hero-eyebrow>Goal execution reimagined</p>
+            <h1 class="hero__title" id="hero-title">
+              <span class="headline" data-hero-line1
+                >Align teams on goals, key results, and the path forward</span
+              >
+            </h1>
+            <p class="hero__lead" data-hero-sub>
+              Goalytics helps you run planning sessions, structure Goals → Objectives → Key
+              Results, and act on AI-powered <strong>GI Insights</strong>—so strategy becomes
+              measurable progress.
+            </p>
+            <div class="hero__actions" data-hero-cta>
+              <a class="btn btn--primary btn--lg" href="#contact">Start a conversation</a>
+              <a class="btn btn--ghost btn--lg" href="#features">See the platform</a>
+            </div>
+            <ul class="hero__chips" aria-label="Key capabilities">
+              <li>Collaborative sessions</li>
+              <li>AI-assisted planning</li>
+              <li>Real-time progress</li>
+            </ul>
+          </div>
+
+          <div class="hero__visual" data-hero-mock>
+            <div class="dashboard-mock" role="img" aria-label="Goalytics dashboard preview">
+              <div class="dashboard-mock__chrome">
+                <span class="dashboard-mock__dot"></span>
+                <span class="dashboard-mock__dot"></span>
+                <span class="dashboard-mock__dot"></span>
+                <span class="dashboard-mock__url">app.goalytics.io / organization</span>
+              </div>
+              <div class="dashboard-mock__body">
+                <aside class="db-sidebar">
+                  <div class="db-sidebar__brand">G</div>
+                  <ul class="db-sidebar__list">
+                    <li class="is-active">Dashboard</li>
+                    <li>Goals &amp; Objectives</li>
+                    <li>Sessions</li>
+                    <li>Reports</li>
+                    <li>Team</li>
+                  </ul>
+                </aside>
+                <div class="db-main">
+                  <header class="db-header">
+                    <h2 class="db-header__title">Q2 Strategic Alignment</h2>
+                    <div class="db-header__pills">
+                      <span class="pill">Collaborative</span>
+                      <span class="pill pill--ai">GI Insights</span>
+                    </div>
+                  </header>
+                  <div class="db-kpis">
+                    <div class="kpi">
+                      <span class="kpi__label">Active goals</span>
+                      <span class="kpi__value">24</span>
+                      <span class="kpi__delta kpi__delta--up">+3</span>
+                    </div>
+                    <div class="kpi">
+                      <span class="kpi__label">Key results on track</span>
+                      <span class="kpi__value">86%</span>
+                      <span class="kpi__delta kpi__delta--up">+6%</span>
+                    </div>
+                    <div class="kpi">
+                      <span class="kpi__label">Open sessions</span>
+                      <span class="kpi__value">5</span>
+                      <span class="kpi__delta kpi__delta--neu">0</span>
+                    </div>
+                  </div>
+                  <div class="db-panels">
+                    <div class="db-chart">
+                      <div class="db-chart__head">
+                        <span>Progress velocity</span>
+                        <span class="db-chart__tag">7d</span>
+                      </div>
+                      <svg class="spark" viewBox="0 0 320 80" role="img" aria-hidden="true">
+                        <path
+                          class="spark__area"
+                          d="M0,60 C40,55 60,20 100,30 C140,40 180,5 220,20 C260,35 300,10 320,15 L320,80 L0,80 Z"
+                        />
+                        <path
+                          class="spark__line"
+                          d="M0,60 C40,55 60,20 100,30 C140,40 180,5 220,20 C260,35 300,10 320,15"
+                        />
+                      </svg>
+                    </div>
+                    <div class="db-tree" aria-label="OKR sample">
+                      <div class="okr-row level-goal">
+                        <span class="okr__badge">G</span>
+                        <div>
+                          <p class="okr__title">Expand product-led growth in EMEA</p>
+                          <div class="okr__bar"><span style="width: 72%"></span></div>
+                        </div>
+                        <span class="okr__pct">72%</span>
+                      </div>
+                      <div class="okr-row level-obj">
+                        <span class="okr__badge okr__badge--o">O</span>
+                        <div>
+                          <p class="okr__title">Increase net-new pipeline</p>
+                          <div class="okr__bar okr__bar--soft"><span style="width: 64%"></span></div>
+                        </div>
+                        <span class="okr__pct">64%</span>
+                      </div>
+                      <div class="okr-row level-kr">
+                        <span class="okr__badge okr__badge--kr">KR</span>
+                        <div>
+                          <p class="okr__title">Qualified opportunities</p>
+                          <div class="okr__bar okr__bar--soft"><span style="width: 58%"></span></div>
+                        </div>
+                        <span class="okr__pct">58%</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. About -->
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <div class="container about__inner">
+          <div class="about__quote reveal">
+            <h2 class="visually-hidden" id="about-title">About Goalytics</h2>
+            <blockquote>
+              “Make every planning session a shared source of truth—from executives to teams—<em
+                >without losing the nuance of how work really gets done.</em
+              >”
+            </blockquote>
+            <p class="about__quote-meta">Built for organizations that need clarity, alignment, and momentum.</p>
+          </div>
+          <div class="about__stats" data-stats>
+            <div class="stat reveal">
+              <span class="stat__num" data-count="12000" data-suffix="+" data-start="0">0</span>
+              <span class="stat__label">Goals tracked in sessions</span>
+            </div>
+            <div class="stat reveal">
+              <span class="stat__num" data-count="500" data-suffix="+" data-start="0">0</span>
+              <span class="stat__label">Departments &amp; project nodes</span>
+            </div>
+            <div class="stat reveal">
+              <span class="stat__num" data-count="4" data-suffix="" data-start="0">0</span>
+              <span class="stat__label">Core roles: admin to viewer</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Bento -->
+      <section class="section bento" id="features" aria-labelledby="bento-title">
+        <div class="container">
+          <header class="section-head section-head--center">
+            <p class="eyebrow">Platform</p>
+            <h2 class="section-title" id="bento-title">Everything you need to execute on strategy</h2>
+            <p class="section-sub">
+              A single workspace for structure, collaboration, and intelligence—tuned to how modern
+              teams run OKR-style goal cycles.
+            </p>
+          </header>
+          <div class="bento-grid">
+            <article class="bento-card bento-card--wide" data-bento>
+              <div class="bento-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M4 5h16M4 12h10M4 19h6" />
+                  <circle cx="16" cy="7" r="2" fill="currentColor" stroke="none" />
+                  <circle cx="20" cy="19" r="1.2" fill="currentColor" stroke="none" />
+                </svg>
+              </div>
+              <h3 class="bento-card__title">Goal planning sessions</h3>
+              <p class="bento-card__text">
+                Run solo, collaborative, or <strong>AI-driven</strong> sessions. Invite the right
+                people, keep discussions structured, and move from ideation to committed outcomes.
+              </p>
+            </article>
+            <article class="bento-card" data-bento>
+              <div class="bento-card__icon bento-card__icon--ai" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M12 3v2M4 8l2-1.5M20 8l-2-1.5" />
+                  <rect x="5" y="9" width="14" height="9" rx="2" />
+                  <path d="M9 14h6M12 12v4" />
+                </svg>
+              </div>
+              <h3 class="bento-card__title">GI Insights</h3>
+              <p class="bento-card__text">
+                Summaries, recommendations, and strong/weak areas across goals, projects, and
+                teams—so leadership discussions start with context.
+              </p>
+            </article>
+            <article class="bento-card" data-bento>
+              <div class="bento-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="3" y="4" width="7" height="6" rx="1" />
+                  <rect x="14" y="4" width="7" height="6" rx="1" />
+                  <rect x="3" y="14" width="7" height="6" rx="1" />
+                  <rect x="14" y="14" width="7" height="6" rx="1" />
+                </svg>
+              </div>
+              <h3 class="bento-card__title">OKR-style structure</h3>
+              <p class="bento-card__text">
+                Goals, objectives, and key results with weighting—keeping outcomes tied to
+                measurable targets and clear ownership.
+              </p>
+            </article>
+            <article class="bento-card" data-bento>
+              <div class="bento-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path
+                    d="M4 19V5a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"
+                  />
+                  <path d="M14 3v4h4" />
+                  <path d="M8 12h4M8 16h6" />
+                </svg>
+              </div>
+              <h3 class="bento-card__title">Progress &amp; reporting</h3>
+              <p class="bento-card__text">
+                Snapshots, comparisons across teams and time, and exports that work for
+                board-ready reviews.
+              </p>
+            </article>
+            <article class="bento-card" data-bento>
+              <div class="bento-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M12 2v2M4 5h2M18 5h2M4 9h0M4 15h0M4 20h0M6 3v18M18 3v2M18 9v0M18 15v0M20 4h-2" />
+                  <circle cx="8" cy="7" r="1.2" fill="currentColor" />
+                  <circle cx="16" cy="11" r="1.2" fill="currentColor" />
+                </svg>
+              </div>
+              <h3 class="bento-card__title">Role-based access</h3>
+              <p class="bento-card__text">
+                Admins, managers, participants, and viewers—each with the right level of control.
+              </p>
+            </article>
+            <article class="bento-card bento-card--span6" data-bento>
+              <div class="bento-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path
+                    d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"
+                  />
+                  <path d="M9 12l2 2 4-4" />
+                </svg>
+              </div>
+              <h3 class="bento-card__title">Real-time collaboration</h3>
+              <p class="bento-card__text">
+                Session chat, scheduling, and presence—so distributed teams stay in sync when it
+                matters.
+              </p>
+            </article>
+            <article class="bento-card bento-card--span6" data-bento>
+              <div class="bento-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M3 3h8v8H3zM13 3h8v4h-8zM13 9h5v4h-5zM3 13h8v8H3zM13 16h8v5h-8z" />
+                </svg>
+              </div>
+              <h3 class="bento-card__title">Organizational hierarchy</h3>
+              <p class="bento-card__text">
+                Organizations, departments, projects, and employees—model how work is really
+                structured.
+              </p>
+            </article>
+            <article class="bento-card bento-card--span12 bento-card--tall" data-bento>
+              <div class="bento-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <path d="M7 8h10M7 12h4M7 16h4" />
+                </svg>
+              </div>
+              <h3 class="bento-card__title">Dashboard analytics</h3>
+              <p class="bento-card__text">
+                Visualize performance with charts and goal trees that surface what needs attention
+                first. Aggregate signal across departments and projects in one place.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. CTA -->
+      <section class="section cta-block" id="cta" aria-labelledby="cta-title">
+        <div class="container cta-block__inner" data-cta>
+          <div class="cta-block__glow" aria-hidden="true"></div>
+          <div class="cta-block__content">
+            <h2 class="cta-block__title" id="cta-title">See Goalytics in your org’s workflow</h2>
+            <p class="cta-block__sub">
+              Whether you are rolling out OKRs or refining an existing process—start with a guided
+              walkthrough.
+            </p>
+            <div class="cta-block__actions">
+              <a class="btn btn--secondary btn--lg" href="#contact">Book a walkthrough</a>
+              <a class="btn btn--ghost-invert btn--lg" href="#how">View how it works</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. What we offer -->
+      <section class="section offer" id="offer" aria-labelledby="offer-title">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">What we offer</p>
+            <h2 class="section-title" id="offer-title">A complete operating system for goal execution</h2>
+            <p class="section-sub">Three pillars that take you from planning to progress.</p>
+          </header>
+          <div class="offer-grid">
+            <article class="offer-card" data-offer>
+              <span class="offer-card__n">01</span>
+              <h3>Structured goal cycles</h3>
+              <p>
+                Onboard your organization, define strategy, and translate it into goals that teams
+                can actually execute.
+              </p>
+            </article>
+            <article class="offer-card offer-card--b" data-offer>
+              <span class="offer-card__n">02</span>
+              <h3>Intelligence, not noise</h3>
+              <p>
+                <strong>Goalytics Intelligence</strong> helps you prepare better conversations and
+                spot blockers before they become surprises.
+              </p>
+            </article>
+            <article class="offer-card offer-card--c" data-offer>
+              <span class="offer-card__n">03</span>
+              <h3>Proof for stakeholders</h3>
+              <p>
+                Reporting and snapshots you can use to compare across teams, projects, and time
+                windows.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. How it works -->
+      <section class="section how" id="how" aria-labelledby="how-title">
+        <div class="container">
+          <header class="section-head section-head--center">
+            <p class="eyebrow">How it works</p>
+            <h2 class="section-title" id="how-title">From org setup to measurable outcomes</h2>
+            <p class="section-sub">A clear path your teams can follow—without the spreadsheet chaos.</p>
+          </header>
+          <div class="how__track">
+            <div class="how__line" data-how-line>
+              <div class="how__line-progress" aria-hidden="true"></div>
+            </div>
+            <ol class="how__steps" role="list">
+              <li class="how-step" data-how-step>
+                <span class="how-step__num">1</span>
+                <h3>Setup your org</h3>
+                <p>Model departments, projects, and team types so access maps to your structure.</p>
+              </li>
+              <li class="how-step" data-how-step>
+                <span class="how-step__num">2</span>
+                <h3>Define goals &amp; OKRs</h3>
+                <p>Build goals, objectives, and key results with targets that everyone understands.</p>
+              </li>
+              <li class="how-step" data-how-step>
+                <span class="how-step__num">3</span>
+                <h3>Run planning sessions</h3>
+                <p>Collaborate in real time, align with context, and commit with weighting in-session.</p>
+              </li>
+              <li class="how-step" data-how-step>
+                <span class="how-step__num">4</span>
+                <h3>Track &amp; report</h3>
+                <p>Use analytics and reports to see trends, compare teams, and adjust next quarter.</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Why choose us -->
+      <section class="section why" id="why" aria-labelledby="why-title">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">Why Goalytics</p>
+            <h2 class="section-title" id="why-title">Built for the messy reality of execution</h2>
+            <p class="section-sub">Not another generic dashboard—built around sessions, structure, and signal.</p>
+          </header>
+          <div class="why-grid">
+            <article class="why-card" data-why>
+              <h3>Session-first, not form-first</h3>
+              <p>Workshops are where decisions happen. Goalytics is designed to support how teams actually plan.</p>
+            </article>
+            <article class="why-card" data-why>
+              <h3>Outcomes, not just tasks</h3>
+              <p>Connect targets to KRs, progress, and reporting—so you know what success means numerically.</p>
+            </article>
+            <article class="why-card" data-why>
+              <h3>Scales with your org model</h3>
+              <p>From departments to projects to people—map what exists today and evolve as you grow.</p>
+            </article>
+            <article class="why-card" data-why>
+              <h3>Human + AI, intentionally</h3>
+              <p>GI Insights and AI assist where it helps, without replacing ownership and leadership judgment.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Contact -->
+      <section class="section contact" id="contact" aria-labelledby="contact-title">
+        <div class="container contact__grid">
+          <div class="contact__aside">
+            <p class="eyebrow">Contact</p>
+            <h2 class="section-title" id="contact-title">Let’s build your next great quarter</h2>
+            <p class="contact__lead">
+              Share a few details. We’ll follow up to schedule a demo and answer your toughest planning
+              questions.
+            </p>
+            <ul class="contact__meta" role="list">
+              <li>
+                <span class="contact__k">Response time</span>
+                <span class="contact__v">Within 1–2 business days</span>
+              </li>
+              <li>
+                <span class="contact__k">Built for</span>
+                <span class="contact__v">B2B teams across industries</span>
+              </li>
+            </ul>
+            <ul class="contact__social" role="list" aria-label="Social">
+              <li><a href="#" rel="nofollow noopener">LinkedIn</a></li>
+              <li><a href="#" rel="nofollow noopener">X</a></li>
+            </ul>
+          </div>
+          <form
+            class="contact__form"
+            data-contact-form
+            data-contact-endpoint="contact.php"
+            novalidate
+          >
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input
+                class="input"
+                id="name"
+                name="name"
+                type="text"
+                autocomplete="name"
+                required
+                placeholder="Alex Morgan"
+                data-form-field
+              />
+            </div>
+            <div class="form-row form-row--half">
+              <div>
+                <label for="email">Work email</label>
+                <input
+                  class="input"
+                  id="email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                  placeholder="you@company.com"
+                  data-form-field
+                />
+              </div>
+              <div>
+                <label for="company">Company</label>
+                <input
+                  class="input"
+                  id="company"
+                  name="company"
+                  type="text"
+                  autocomplete="organization"
+                  required
+                  placeholder="Acme Inc."
+                  data-form-field
+                />
+              </div>
+            </div>
+            <div class="form-row form-row--half">
+              <div>
+                <label for="role">Role <span class="form-optional">(optional)</span></label>
+                <input
+                  class="input"
+                  id="role"
+                  name="role"
+                  type="text"
+                  autocomplete="organization-title"
+                  placeholder="e.g. VP Operations"
+                  data-form-field
+                />
+              </div>
+              <div>
+                <label for="size">Organization size <span class="form-optional">(optional)</span></label>
+                <select class="input input--select" id="size" name="size" data-form-field>
+                  <option value="">Select…</option>
+                  <option value="1–10">1–10</option>
+                  <option value="11–50">11–50</option>
+                  <option value="51–200">51–200</option>
+                  <option value="201–1000">201–1000</option>
+                  <option value="1000+">1000+</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea
+                class="input input--area"
+                id="message"
+                name="message"
+                rows="4"
+                required
+                placeholder="Tell us about your current goal-setting process, teams, and timeline."
+                data-form-field
+              ></textarea>
+            </div>
+            <p
+              class="form__note"
+              role="status"
+              aria-live="polite"
+              data-form-status
+              hidden
+            ></p>
+            <button class="btn btn--primary btn--lg form__submit" type="submit" data-form-submit>
+              Send message
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container footer__top">
+        <div class="footer__brand">
+          <a class="logo logo--footer" href="#top" aria-label="Goalytics home">
+            <img
+              class="logo__img"
+              src="assets/logo-white.svg"
+              width="200"
+              height="36"
+              alt=""
+              decoding="async"
+            />
+          </a>
+          <p>Goal execution. Intelligence. Momentum.</p>
+        </div>
+        <nav class="footer__nav" aria-label="Footer">
+          <a href="#about">About</a>
+          <a href="#features">Platform</a>
+          <a href="#offer">What We Offer</a>
+          <a href="#how">How it Works</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="footer__rule"></div>
+      <div class="container footer__bottom">
+        <p>© <span data-year></span> Goalytics. All rights reserved.</p>
+        <p class="footer__fine">Trademark names used for descriptive purposes only.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" crossorigin="anonymous"></script>
+    <script src="script.js" defer></script>
+  </body>
+</html>
